@@ -93,7 +93,7 @@ hr {
 
 .mic-circle img:first-child{
   width: 100%;
-}
+} 
 
 .mic-circle img:nth-child(2){
   position: absolute;
@@ -357,12 +357,7 @@ footer .spoti {
 /* Mobile Responsive */
 @media screen and (max-width: 768px) {
   
-  /* nav {
-    flex-direction: column;
-    align-items: center;
-    gap: 15px;
-    padding-bottom: 15px;
-  } */
+  
 
   .tech {
     font-size: 35px;
@@ -371,9 +366,9 @@ footer .spoti {
 
   .episod {
     display: none;
-    flex-direction: column;
+    /* flex-direction: column;
     gap: 10px;
-    margin-top: 10px;
+    margin-top: 10px; */
   }
   .subscribe-btn {
     display: none;
